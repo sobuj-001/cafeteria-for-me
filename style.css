@@ -468,7 +468,7 @@ footer p{
 
 @media (max-width:768px){
 
-    .navbar{
+    /* .navbar{
         flex-direction:column;
         height:auto;
         padding:20px 0;
@@ -479,7 +479,7 @@ footer p{
         text-align:center;
         margin:20px 0;
         gap:15px;
-    }
+    } */
 
     .hero{
         padding:0 20px;
